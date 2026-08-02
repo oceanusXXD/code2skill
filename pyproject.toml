@@ -66,12 +66,12 @@ test = [
 ]
 release = [
   "build>=1.5.1",
-  "twine>=6.0",
+  "twine>=7.0.0",
 ]
 dev = [
   "build>=1.5.1",
   "pytest>=8.0",
-  "twine>=6.0",
+  "twine>=7.0.0",
 ]
 
 [project.scripts]
